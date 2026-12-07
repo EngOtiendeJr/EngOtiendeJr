@@ -24,15 +24,15 @@ I explore the intersection of software development, cybersecurity and emerging t
 
 ### Programming Languages
 
-<p align="left">   <img src="[https://skillicons.dev/icons?i=python,html,css,js,mysql,bash,cpp&theme=dark](https://skillicons.dev/icons?i=python,html,css,js,mysql,bash,cpp\&theme=dark)" > \</p>
+<p align="left">   <img src="[https://skillicons.dev/icons?i=python,html,css,js,mysql,bash,cpp&theme=dark](https://skillicons.dev/icons?i=python,html,css,js,mysql,bash,cpp\&theme=dark)" > </p>
 
 ### Frameworks & Libraries
 
-<p align="left">   <img src="[https://skillicons.dev/icons?i=django,flask,opencv,pytorch&theme=dark](https://skillicons.dev/icons?i=django,flask,opencv,pytorch\&theme=dark)" > \</p>
+<p align="left">   <img src="[https://skillicons.dev/icons?i=django,flask,opencv,pytorch&theme=dark](https://skillicons.dev/icons?i=django,flask,opencv,pytorch\&theme=dark)" > </p>
 
 ### Tools, Platforms & Hardware
 
-<p align="left">   <img src="[https://skillicons.dev/icons?i=git,github,linux,arduino,raspberrypi,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,linux,arduino,raspberrypi,vscode\&theme=dark)" > \</p>
+<p align="left">   <img src="[https://skillicons.dev/icons?i=git,github,linux,arduino,raspberrypi,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,linux,arduino,raspberrypi,vscode\&theme=dark)" > </p>
 
 **Additional tools:** ESP32 · n8n · Termux
 
