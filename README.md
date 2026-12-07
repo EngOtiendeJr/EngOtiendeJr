@@ -1,105 +1,146 @@
- <!-- HERO -->
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:07111F,45:123B5D,100:00C2A8&text=REAGAN%20OTIENDE&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=BUILDING%20TECHNOLOGY%20WITH%20PURPOSE&descAlignY=58&descSize=13&animation=fadeIn" width="100%" alt="Reagan Otiende profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1624&height=210&section=header&text=REAGAN%20OTIENDE&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20%7C%20SECURITY%20%7C%20INTELLIGENT%20TECHNOLOGY&descSize=13&descAlignY=65&animation=fadeIn" width="100%" alt="Reagan Otiende — technology profile"/>
 
-### SOFTWARE DEVELOPER  /  AI & IoT INNOVATOR  /  CYBERSECURITY ENTHUSIAST
+### SOFTWARE DEVELOPER  ·  CYBERSECURITY ENTHUSIAST  ·  AI & IoT INNOVATOR
 
-*Proud Scout · Technology Builder · Lifelong Learner*
+**Proud Scout | Technology Builder | Lifelong Learner**
 
-[![GitHub](https://img.shields.io/badge/GitHub-EngOtiendeJr-111827?style=flat-square&logo=github)](https://github.com/EngOtiendeJr)
-[![Website](https://img.shields.io/badge/Villakazi%20Scout%20Tech-Visit%20Website-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://villakaziscouts.org)
+[![GitHub](https://img.shields.io/badge/GitHub-EngOtiendeJr-0B1624?style=for-the-badge&logo=github&logoColor=00D6B2)](https://github.com/EngOtiendeJr)
+[![Villakazi Scout Tech](https://img.shields.io/badge/VILLAKAZI_SCOUT_TECH-Visit-0B1624?style=for-the-badge&logo=googlechrome&logoColor=00D6B2)](https://villakaziscouts.org)
+
+*Turning curiosity into capability, and ideas into practical technology.*
 
 </div>
 
 ---
 
-## `01` — THE MINDSET
+## 01 / PROFILE
 
-I am Reagan Otiende, a developer and technology enthusiast interested in building solutions where software meets the real world.
+I am Reagan Otiende, a technology enthusiast passionate about building digital solutions and exploring how emerging technologies can solve real-world challenges.
 
-From web applications and digital systems to artificial intelligence, cybersecurity and connected hardware, I enjoy exploring how technology can solve practical problems.
+My interests span software development, cybersecurity, artificial intelligence, automation and embedded systems. I enjoy experimenting, learning through practical projects and connecting different technologies to create useful solutions.
 
-I don't believe in learning technology just to know it. I believe in **learning, building, testing and creating something useful.**
+**My approach:** Understand the problem. Build the solution. Test the possibilities. Keep improving.
 
-## `02` — AREAS OF EXPLORATION
+---
 
-| DOMAIN | WHAT I WORK ON |
+## 02 / WHAT I DO
+
+| FIELD | CAPABILITIES |
 |:--|:--|
-| **Software Engineering** | Web development, backend systems and digital products |
-| **Cybersecurity** | Security research, Linux and ethical security experimentation |
+| **Software Development** | Website development, web applications and backend systems |
+| **Cybersecurity** | Security research, Linux environments and ethical security experimentation |
 | **Artificial Intelligence** | AI integration, computer vision and object detection |
-| **IoT & Embedded Systems** | ESP32, electronics and connected-device prototypes |
-| **Automation** | Workflow design, integrations and smarter digital processes |
+| **IoT & Embedded Systems** | ESP32, connected devices and hardware prototyping |
+| **Automation** | Workflow automation, integrations and digital process improvement |
 
-## `03` — MY TECH STACK
+---
 
-**Languages & Web**
+## 03 / TECHNOLOGY ECOSYSTEM
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**01 — Languages & Web Technologies**
 
-**Frameworks & AI**
+<p>
+<img src="https://img.shields.io/badge/Python-0B1624?style=flat-square&logo=python&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/HTML5-0B1624?style=flat-square&logo=html5&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/CSS3-0B1624?style=flat-square&logo=css3&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/JavaScript-0B1624?style=flat-square&logo=javascript&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/SQL-0B1624?style=flat-square&logo=mysql&logoColor=00D6B2"/>
+</p>
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-222222?style=flat-square&logo=flask&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+**02 — Frameworks & Libraries**
 
-**Systems & Hardware**
+<p>
+<img src="https://img.shields.io/badge/Django-0B1624?style=flat-square&logo=django&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/Flask-0B1624?style=flat-square&logo=flask&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/OpenCV-0B1624?style=flat-square&logo=opencv&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/PyTorch-0B1624?style=flat-square&logo=pytorch&logoColor=00D6B2"/>
+</p>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=222222)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+**03 — Systems & Hardware**
 
-<sub>Python, HTML and CSS are part of my current development toolkit. I have foundational knowledge of JavaScript and SQL and am actively improving both.</sub>
+<p>
+<img src="https://img.shields.io/badge/Linux-0B1624?style=flat-square&logo=linux&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/Git-0B1624?style=flat-square&logo=git&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/Arduino-0B1624?style=flat-square&logo=arduino&logoColor=00D6B2"/>
+<img src="https://img.shields.io/badge/ESP32-0B1624?style=flat-square&logo=espressif&logoColor=00D6B2"/>
+</p>
 
-## `04` — SELECTED WORK
+<sub>My core development experience includes Python, HTML and CSS. I have foundational knowledge of JavaScript and SQL and am actively developing my skills in both.</sub>
 
-A few projects and experiments from my development journey:
+---
 
-- **[Akash Art Space](https://github.com/EngOtiendeJr/Akash-Art-Space)** — A creative web development project.
-- **[Wakulima Equipment](https://github.com/EngOtiendeJr/Wakulima-Equipment)** — A digital project in the agricultural equipment space.
-- **[Django Website Template](https://github.com/EngOtiendeJr/Django-website-template)** — A reusable starting point for Django web development.
-
-## `05` — BEYOND THE CODE
+## 04 / INNOVATION & INITIATIVES
 
 ### VILLAKAZI SCOUT TECH
-My technology initiative, driven by software, AI, IoT and purposeful innovation.
+Technology with purpose.
 
-### LUMA — ASSISTIVE TECHNOLOGY
+An initiative exploring software development, AI, IoT and practical technology solutions.
+
+[Explore Villakazi Scout Tech](https://villakaziscouts.org)
+
+### LUMA SMART GLASSES
+Assistive technology in development.
+
 An experimental smart-glasses project exploring computer vision and obstacle awareness to support people with visual impairments.
 
-### THE SCOUT SPIRIT
-A proud member of the Scouting movement. I value leadership, discipline, teamwork, service and being prepared.
+### VILLAKAZI ROVER SCOUTS
+Service. Leadership. Progress.
 
-## `06` — GITHUB / ACTIVITY
+A proud part of my journey, shaping my values in teamwork, discipline, leadership, community service and preparedness.
+
+---
+
+## 05 / GITHUB INSIGHTS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=EngOtiendeJr&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C2A8&text_color=CBD5E1&icon_color=38BDF8" height="160" alt="GitHub contribution statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=EngOtiendeJr&show_icons=true&hide_border=true&bg_color=0B1624&title_color=00D6B2&text_color=C9D5E3&icon_color=38BDF8&rank_icon=github" width="49%" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EngOtiendeJr&layout=compact&hide_border=true&bg_color=0B1624&title_color=00D6B2&text_color=C9D5E3" width="49%" alt="Most used GitHub languages"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=EngOtiendeJr&bg_color=0B1624&color=C9D5E3&line=00D6B2&point=38BDF8&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity"/>
 
 </div>
 
-## `07` — LET'S CREATE IMPACT
+---
 
-I am interested in connecting with developers, technology organisations, businesses and people building meaningful solutions.
+## 06 / THE PERSON BEHIND THE CODE
 
-Whether it's a website, a digital product, an intelligent system or an experimental hardware project, I believe good ideas deserve the opportunity to become reality.
+I believe technology is most powerful when it serves people.
+
+Scouting has taught me to be prepared, work with others, take responsibility and serve my community. I carry those principles into the way I approach technology and innovation.
+
+**Beyond technology:** Leadership · Service · Teamwork · Curiosity · Continuous Learning
+
+---
+
+## 07 / COLLABORATE WITH ME
+
+I am interested in connecting with:
+
+- Businesses and organisations seeking practical digital solutions.
+- Developers and innovators interested in building together.
+- Technology initiatives exploring AI, cybersecurity and IoT.
+- People with ideas worth turning into working products.
+
+Have a project, an idea or a challenge? Let's connect and explore what we can build.
 
 <div align="center">
 
-### BUILD. SECURE. INNOVATE. SERVE.
+[![GitHub](https://img.shields.io/badge/CONNECT_ON_GITHUB-0B1624?style=for-the-badge&logo=github&logoColor=00D6B2)](https://github.com/EngOtiendeJr)
+[![Website](https://img.shields.io/badge/VILLAKAZI_SCOUT_TECH-0B1624?style=for-the-badge&logo=googlechrome&logoColor=00D6B2)](https://villakaziscouts.org)
+
+<br/>
+
+### BUILD · SECURE · INNOVATE · SERVE
 
 **Technology with purpose. Progress through service.**
 
 *BE PREPARED.*
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1624&height=100&section=footer" width="100%" alt="Profile footer"/>
+
 </div>
-
-
-
