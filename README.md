@@ -125,7 +125,7 @@ Available for collaboration, software development, technology projects and innov
 
 ---
 
-\<p align="center">   \<strong>BUILD · SECURE · INNOVATE · SERVE\</strong>   \<br/>   \<sub>Technology with purpose. Progress through service.\</sub> \</p>
+<p align="center">   <strong>BUILD · SECURE · INNOVATE · SERVE</strong>   <br/>   \<sub>Technology with purpose. Progress through service.\</sub> \</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=EngOtiendeJr&style=flat-square&color=0969DA&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=EngOtiendeJr\&style=flat-square\&color=0969DA\&label=PROFILE+VIEWS)" alt="Profile views"/> \</p>
+<p align="center">   <img src="[https://komarev.com/ghpvc/?username=EngOtiendeJr&style=flat-square&color=0969DA&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=EngOtiendeJr\&style=flat-square\&color=0969DA\&label=PROFILE+VIEWS)" alt="Profile views"/> </p>
 
