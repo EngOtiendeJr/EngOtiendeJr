@@ -108,5 +108,4 @@ Leadership, teamwork, community service and personal development through Scoutin
   <br>
   <em>Technology with purpose. Progress through service.</em>
   <br><br>
-  <strong>BE PREPARED.</strong>
 </p>
