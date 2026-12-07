@@ -1,94 +1,72 @@
 # REAGAN OTIENDE
 
-**Software Developer | Cybersecurity Enthusiast | AI & IoT Innovator | Proud Scout**
+**Software Developer · Cybersecurity Enthusiast · AI & IoT Innovator · Proud Scout**
 
-I build practical digital solutions and explore emerging technologies to solve real-world problems.
+I build practical digital solutions and explore technology that solves real-world problems. My interests span web development, cybersecurity, artificial intelligence, automation and embedded systems.
 
-My interests span software engineering, cybersecurity, artificial intelligence, automation and embedded systems. I enjoy learning through hands-on development, experimenting with new technologies and transforming ideas into useful solutions.
+I learn by building: turning ideas into prototypes, improving systems through experimentation, and developing the skills to create useful, reliable technology.
 
-**Build with purpose. Think critically. Innovate continuously.**
-
----
-
-## PROFESSIONAL FOCUS
-
-**Software Development**  
-Developing websites, web applications, backend systems and digital solutions.
-
-**Cybersecurity**  
-Exploring information security, Linux environments, security research and ethical security experimentation.
-
-**Artificial Intelligence**  
-Working with AI integration, computer vision and intelligent object detection.
-
-**IoT & Embedded Systems**  
-Exploring ESP32 development, connected devices, electronics and hardware prototyping.
-
-**Automation & Integration**  
-Developing automated workflows and connecting technologies to improve digital processes.
+**Build with purpose. Secure what matters. Keep innovating.**
 
 ---
 
-## TECHNOLOGIES & TOOLS
+## WHAT I BRING
 
-**Programming Languages**
+- **Software development** — Websites, web applications, backend development and digital experiences.
+- **Cybersecurity** — Linux environments, security research and ethical security experimentation.
+- **Artificial intelligence** — AI integration, computer vision and object detection.
+- **IoT & embedded systems** — ESP32 development, connected devices and hardware prototyping.
+- **Automation** — Workflow automation, integrations and practical digital solutions.
 
-Python · HTML · CSS · JavaScript · SQL
+## LANGUAGES
 
-**Frameworks & Libraries**
+**Working with:** Python · HTML · CSS · JavaScript · SQL · Bash / Shell · C / C++
 
-Django · Flask · OpenCV · PyTorch
+**Developing further:** JavaScript and SQL, alongside continued growth in Python and software development.
 
-**Development & Hardware**
+I use Python for programming and AI-related experimentation; HTML and CSS for web interfaces; JavaScript for web interactivity; SQL for working with data; and Shell scripting and C/C++ in Linux, Termux and Arduino/ESP32 environments.
 
-Git · Linux · Arduino · ESP32
+## FRAMEWORKS, LIBRARIES & TOOLS
 
-*I have a foundation in Python, HTML and CSS, with introductory knowledge of JavaScript and SQL. I am continuously developing my skills through practical projects and learning.*
+**Frameworks & libraries:** Django · Flask · OpenCV · PyTorch
 
----
+**Development & platforms:** Git · Linux · Arduino · ESP32
 
-## SELECTED WORK & INITIATIVES
+**Automation & workflow tools:** n8n
 
-**[Akash Art Space](https://github.com/EngOtiendeJr/Akash-Art-Space)**  
-A creative web development project.
+## SELECTED WORK
 
-**[Wakulima Equipment](https://github.com/EngOtiendeJr/Wakulima-Equipment)**  
-A digital project in the agricultural equipment space.
+- **[Akash Art Space](https://github.com/EngOtiendeJr/Akash-Art-Space)** — Creative web development and digital presentation.
+- **[Futuregrid Technology](https://github.com/EngOtiendeJr/Futuregrid-Teachnology)** — A technology-focused web project.
+- **[Wakulima Equipment](https://github.com/EngOtiendeJr/Wakulima-Equipment)** — A digital project in the agricultural equipment space.
+- **[Django Website Template](https://github.com/EngOtiendeJr/Django-website-template)** — A reusable foundation for Django web projects.
 
-**[Villakazi Scout Tech](https://villakaziscouts.org)**  
-A technology initiative exploring software development, AI, IoT and practical innovation.
+## INITIATIVES
+
+**Villakazi Scout Tech**  
+A technology initiative exploring software, AI, IoT and practical innovation.  
+[Visit Villakazi](https://villakaziscouts.org)
 
 **LUMA Smart Glasses**  
-An experimental assistive-technology project exploring computer vision and obstacle awareness.
+An experimental assistive-technology prototype exploring computer vision and obstacle awareness.
 
----
+**Villakazi Rover Scouts**  
+A proud part of my journey, grounded in leadership, teamwork, discipline and community service.
 
-## BEYOND TECHNOLOGY
+## HOW I WORK
 
-**Proud Scout.**
+I value practical problem-solving, continuous learning, responsible experimentation and collaboration. I am interested in opportunities to contribute to software projects, develop digital solutions and work with people building technology with purpose.
 
-Scouting has shaped my values in leadership, discipline, teamwork, responsibility and community service. I bring these principles into my approach to technology, collaboration and problem-solving.
+## LET'S CONNECT
 
-**Be Prepared.**
+If you have a project, an idea or a challenge worth solving, let's connect.
 
----
-
-## COLLABORATION & OPPORTUNITIES
-
-I welcome opportunities to:
-
-- Develop websites and practical software solutions.
-- Collaborate on technology and innovation projects.
-- Explore AI, cybersecurity and IoT applications.
-- Contribute to meaningful digital initiatives.
-- Learn, exchange ideas and grow alongside other developers.
-
-**Interested in building something meaningful?**
-
-[GitHub Profile](https://github.com/EngOtiendeJr) · [Villakazi Scout Tech](https://villakaziscouts.org)
+[GitHub](https://github.com/EngOtiendeJr) · [Villakazi Scout Tech](https://villakaziscouts.org)
 
 ---
 
 **BUILD · SECURE · INNOVATE · SERVE**
 
 *Technology with purpose. Progress through service.*
+
+**Be Prepared.**
