@@ -1,131 +1,63 @@
-# Reagan Otiende
+# REAGAN OTIENDE
 
-### Software Developer | Cybersecurity Enthusiast | AI & IoT Innovator | Proud Scout
+### Software Developer · Cybersecurity Enthusiast · AI & IoT Innovator · Proud Scout
 
-**Building technology. Exploring security. Creating solutions.**
+I turn ideas into practical technology solutions.
 
-I work across software development, cybersecurity, artificial intelligence and Internet of Things. I enjoy building practical applications, exploring security technologies and developing intelligent hardware prototypes.
+I explore and build digital solutions through software development, cybersecurity, artificial intelligence and connected hardware. I enjoy learning new technologies, experimenting with ideas and turning real-world challenges into working prototypes.
 
-[GitHub](https://github.com/EngOtiendeJr) · [Repositories](https://github.com/EngOtiendeJr?tab=repositories) · [Villakazi Scout Tech](https://villakaziscouts.org)
+**My philosophy: Build useful things. Secure what matters. Keep innovating.**
 
 ---
 
-## 01. Developer Console
+## WHAT I BUILD
 
-```text
-reagan@github:~$ whoami
+| Area                        | Focus                                                                      |
+| --------------------------- | -------------------------------------------------------------------------- |
+| **Software Development**    | Websites, web applications and backend systems                             |
+| **Cybersecurity**           | Security research, Linux environments and ethical security experimentation |
+| **Artificial Intelligence** | AI integration, computer vision and object detection                       |
+| **IoT & Embedded Systems**  | ESP32 development, connected devices and hardware prototypes               |
+| **Automation**              | Workflow automation, system integration and digital efficiency             |
 
-Software Developer
-Cybersecurity Enthusiast
-AI & Computer Vision Explorer
-IoT & Embedded Systems Innovator
-Automation Enthusiast
-Proud Scout
+## TECHNOLOGY TOOLKIT
 
-reagan@github:~$ mission
+**Programming Languages**
 
-BUILD | SECURE | INNOVATE | SERVE
-```
+Python · HTML · CSS · JavaScript · SQL
 
-## 02. Areas of Focus
+**Frameworks & Libraries**
 
-| Field                   | What I Explore                                                   |
-| ----------------------- | ---------------------------------------------------------------- |
-| Software Development    | Web applications, backend systems and APIs                       |
-| Cybersecurity           | Ethical security research, security tools and Linux environments |
-| Artificial Intelligence | AI integration, computer vision and object detection             |
-| IoT & Embedded Systems  | ESP32, connected devices and hardware prototypes                 |
-| Automation              | Workflow automation and intelligent processes                    |
-| Database Development    | Database fundamentals and application data management            |
+Django · Flask · OpenCV · PyTorch
 
-## 03. Cybersecurity & Security Research
+**Platforms & Tools**
 
-Interested in understanding how systems work, identifying vulnerabilities and developing better security practices.
+Linux · Git · Arduino · ESP32
 
-- Ethical hacking and security research
-- Linux and Termux environments
-- Security tools and experimentation
-- Network security fundamentals
-- System security and troubleshooting
+<sub>Continuously developing my skills in JavaScript, SQL and modern software technologies.</sub>
 
-**Security-focused repositories:**
-
-- [BlueHunter](https://github.com/EngOtiendeJr/BlueHunter)
-- [BlueSpy](https://github.com/EngOtiendeJr/BlueSpy)
-- [Hacking Tools](https://github.com/EngOtiendeJr/Hacking-Tools)
-- [T-HYDRA](https://github.com/EngOtiendeJr/T-HYDRA)
-
-*Security research is conducted for learning and authorized testing.*
-
-## 04. Featured Projects
-
-| Project                                                                            | Area                |
-| ---------------------------------------------------------------------------------- | ------------------- |
-| [Akash Art Space](https://github.com/EngOtiendeJr/Akash-Art-Space)                 | Web Development     |
-| [Futuregrid Technology](https://github.com/EngOtiendeJr/Futuregrid-Teachnology)    | Technology          |
-| [Wakulima Equipment](https://github.com/EngOtiendeJr/Wakulima-Equipment)           | Digital Solutions   |
-| [Wakulima Farm Tools](https://github.com/EngOtiendeJr/WAKULIMA-FARM-TOOLS-WEBSITE) | Web Development     |
-| [Django Website Template](https://github.com/EngOtiendeJr/Django-website-template) | Backend Development |
-
-## 05. Technology Stack
-
-**Languages**
-
-
-\
-
-
-**Frameworks, AI & Development**
-
-
-
-\
-
-
-**Systems & Hardware**
-
-
-\
-
-
-## 06. Innovation & Initiatives
+## INNOVATION & INITIATIVES
 
 **Villakazi Scout Tech**
-
-Technology initiative focused on software, AI, IoT and practical innovation.
+My technology initiative exploring software development, AI, IoT and practical innovation.
 
 **LUMA Smart Glasses**
+An experimental assistive-technology project exploring computer vision and obstacle awareness.
 
-Experimental assistive technology exploring computer vision, obstacle awareness and intelligent wearable systems.
+**Villakazi Rover Scouts**
+Proudly involved in scouting, leadership, teamwork and service — bringing the Scout spirit of preparedness and responsibility into technology.
 
-**Proud Scout**
+## GITHUB ACTIVITY
 
-A commitment to leadership, service, teamwork, discipline and continuous learning.
+<p align="center">   <img src="[https://github-readme-stats.vercel.app/api?username=EngOtiendeJr&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=EngOtiendeJr\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub statistics">   <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=EngOtiendeJr&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=EngOtiendeJr\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub language statistics"> </p>
 
-*Be Prepared.*
+## LET'S BUILD SOMETHING MEANINGFUL
 
-## 07. GitHub Analytics
+Open to meaningful collaborations, development opportunities and projects that use technology to solve real-world problems.
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=EngOtiendeJr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=EngOtiendeJr\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub statistics"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=EngOtiendeJr&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=EngOtiendeJr\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Languages"/>
-\</p>
+**BUILD · SECURE · INNOVATE · SERVE**
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=EngOtiendeJr&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=EngOtiendeJr\&theme=tokyonight\&hide_border=true)" width="75%" alt="Contribution streak"/>
-\</p>
-
-## 08. Let's Work Together
-
-Available for collaboration, software development, technology projects and innovative ideas.
-
-**Have a project? Let's build something meaningful.**
+*Technology with purpose. Progress through service.*
 
 
-
----
-
-<p align="center">   <strong>BUILD · SECURE · INNOVATE · SERVE</strong>   <br/>   \<sub>Technology with purpose. Progress through service.\</sub> \</p>
-
-<p align="center">   <img src="[https://komarev.com/ghpvc/?username=EngOtiendeJr&style=flat-square&color=0969DA&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=EngOtiendeJr\&style=flat-square\&color=0969DA\&label=PROFILE+VIEWS)" alt="Profile views"/> </p>
 
