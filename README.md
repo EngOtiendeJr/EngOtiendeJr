@@ -1,222 +1,111 @@
- <div align="center">
+# Reagan Otiende
 
-# REAGAN OTIENDE
+### Software Developer · AI & IoT Innovator · Proud Scout
 
-### SOFTWARE DEVELOPER | AI & IoT INNOVATOR | CYBERSECURITY ENTHUSIAST | PROUD SCOUT
+**Building technology that solves real-world problems.**
 
-**SOFTWARE · INTELLIGENCE · ENGINEERING · SERVICE**
+I develop web applications, backend systems and intelligent technology prototypes. My interests include artificial intelligence, computer vision, automation and connected devices.
 
-*Building technology with purpose. Leading through service. Innovating for impact.*
+\
 
-[![GitHub](https://img.shields.io/badge/GitHub-EngOtiendeJr-181717?style=for-the-badge&logo=github)](https://github.com/EngOtiendeJr)
-[![Scouting](https://img.shields.io/badge/PROUD_SCOUT-BE_PREPARED-267A3E?style=for-the-badge)](https://github.com/EngOtiendeJr)
-
-</div>
 
 ---
 
-## 01 — PROFESSIONAL PROFILE
+## `01` — Developer Console
 
-I am a Kenya-based software developer, technology innovator and proud Scout with a strong interest in building practical solutions through software engineering, artificial intelligence, embedded systems and cybersecurity.
+```text
+reagan@github:~$ whoami
 
-My work combines hands-on technical development with the values of Scouting: leadership, service, discipline, teamwork, integrity and continuous personal growth.
+Software Developer
+AI & IoT Innovator
+Cybersecurity Enthusiast
+Proud Scout
 
-I am particularly interested in transforming ideas into functional applications, intelligent systems and hardware prototypes that address real-world challenges.
+reagan@github:~$ current_focus
 
-**Core areas of interest**
+Building practical software and intelligent systems.
 
-- Software engineering and web application development.
-- Artificial intelligence and computer vision.
-- Internet of Things and embedded systems.
-- Cybersecurity and responsible security research.
-- Assistive technology and accessibility innovation.
-- Technology entrepreneurship and digital transformation.
-- Scouting, leadership and community development.
+reagan@github:~$ mission
 
-## 02 — SCOUTING & LEADERSHIP ⚜️
+BUILD  |  INNOVATE  |  SERVE
+```
 
-Scouting is an important part of my identity. It has shaped my understanding of responsibility, leadership, service and teamwork.
+## `02` — What I Build
 
-I am proud to be part of the Scouting Movement and to contribute to initiatives that encourage personal development, community service and innovation.
+| Area                   | Focus                                    |
+| ---------------------- | ---------------------------------------- |
+| Web Development        | Responsive websites and web applications |
+| Backend Development    | Python, Django and Flask                 |
+| AI & Computer Vision   | Object detection and intelligent systems |
+| IoT & Embedded Systems | ESP32 and hardware prototypes            |
+| Automation             | Practical workflow automation            |
 
-### VILLAKAZI ROVER CREW
+## `03` — Featured Projects
 
-- **Established:** 15 November 2015.
-- **Founders:** Scout Bobo, Scout Edward Munyui and Scout Silvester Mwangi.
-- **Motto:** Service and Progress.
+| Project                                                                            | Description                    |
+| ---------------------------------------------------------------------------------- | ------------------------------ |
+| [Akash Art Space](https://github.com/EngOtiendeJr/Akash-Art-Space)                 | Art-focused web application    |
+| [Futuregrid Technology](https://github.com/EngOtiendeJr/Futuregrid-Teachnology)    | Technology-focused project     |
+| [Wakulima Equipment](https://github.com/EngOtiendeJr/Wakulima-Equipment)           | Agricultural equipment project |
+| [Wakulima Farm Tools](https://github.com/EngOtiendeJr/WAKULIMA-FARM-TOOLS-WEBSITE) | Agricultural web platform      |
+| [Django Website Template](https://github.com/EngOtiendeJr/Django-website-template) | Django development template    |
 
-### VILLAKAZI SCOUT TECH
+## `04` — Technology Stack
 
-A technology initiative focused on exploring and developing practical software, hardware and digital solutions.
+**Languages and web technologies**
 
-Its areas of interest include software development, AI, IoT, assistive technology and technology-driven community development.
 
-**The values behind my work**
+\
 
-| Scout value | Application |
-|---|---|
-| Service | Developing technology that helps people. |
-| Leadership | Taking initiative and encouraging growth. |
-| Integrity | Building responsibly and ethically. |
-| Teamwork | Collaborating and sharing knowledge. |
-| Preparedness | Learning, adapting and staying ready. |
-| Progress | Improving through continuous development. |
 
-**Scout Motto: Be Prepared.**
+**Frameworks and tools**
 
-**Villakazi Rover Crew Motto: Service and Progress.**
 
-## 03 — LANGUAGES & TECHNOLOGIES
 
-### Programming and scripting languages
 
-<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+\
 
-</div>
 
-### Web technologies
+*My GitHub language statistics below automatically reflect the languages detected in my public repositories.*
 
-<div align="center">
+## `05` — Live GitHub Analytics
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=EngOtiendeJr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=EngOtiendeJr\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub statistics"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=EngOtiendeJr&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=EngOtiendeJr\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most used languages"/>
+\</p>
 
-</div>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=EngOtiendeJr&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=EngOtiendeJr\&theme=tokyonight\&hide_border=true)" width="75%" alt="GitHub contribution streak"/>
+\</p>
 
-### Frameworks and development technologies
+## `06` — Innovation & Identity
 
-<div align="center">
+**Villakazi Scout Tech**
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111827?style=flat-square)
+Exploring practical technology solutions through software development, artificial intelligence and hardware innovation.
 
-</div>
+**LUMA — Assistive Technology**
 
-### Hardware and embedded development
+Developing experimental smart-glasses technology focused on assistive vision and obstacle awareness.
 
-<div align="center">
+**Proud Scout**
 
-![ESP32](https://img.shields.io/badge/ESP32-000000?style=flat-square)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-0078D4?style=flat-square)
+Guided by service, leadership, teamwork and continuous learning.
 
-</div>
+*Be Prepared.*
 
-### Development environment and tools
+## `07` — Connect
 
-<div align="center">
+Interested in collaboration, software development, technology projects or innovative ideas?
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square)
+**Let's build something meaningful.**
 
-</div>
 
-*These represent languages and technologies used or explored across my development and learning activities. They do not imply equal proficiency in every technology.*
-
-## 04 — SELECTED INNOVATION
-
-### LUMA — ASSISTIVE SMART GLASSES
-
-An ongoing assistive-technology prototype exploring offline computer vision, object awareness and obstacle detection to support people with visual impairments.
-
-**Technical exploration**
-
-- ESP32-CAM and embedded systems.
-- Python-based computer vision.
-- OpenCV and YOLO object detection.
-- PyTorch-based AI experimentation.
-- HC-SR04 ultrasonic distance sensing.
-- Offline processing and assistive feedback.
-
-*LUMA remains an experimental prototype, not a certified mobility aid.*
-
-## 05 — GITHUB PROJECT PORTFOLIO
-
-My repositories cover web development, software experimentation, automation, Linux environments, scripting and cybersecurity-related learning.
-
-### Web development and applications
-
-| Repository | Project |
-|---|---|
-| [Akash-Art-Space](https://github.com/EngOtiendeJr/Akash-Art-Space) | Django application |
-| [Django-website-template](https://github.com/EngOtiendeJr/Django-website-template) | Django website template |
-| [Futuregrid-Teachnology](https://github.com/EngOtiendeJr/Futuregrid-Teachnology) | Technology web project |
-| [Wakulima-Equipment](https://github.com/EngOtiendeJr/Wakulima-Equipment) | Agricultural equipment project |
-| [WAKULIMA-FARM-TOOLS-WEBSITE](https://github.com/EngOtiendeJr/WAKULIMA-FARM-TOOLS-WEBSITE) | Agricultural tools website |
-| [html-css-course](https://github.com/EngOtiendeJr/html-css-course) | HTML and CSS learning |
-
-### Cybersecurity and security-related learning
-
-| Repository | Project |
-|---|---|
-| [BlueHunter](https://github.com/EngOtiendeJr/BlueHunter) | Bluetooth security-related experimentation |
-| [BlueSpy](https://github.com/EngOtiendeJr/BlueSpy) | Bluetooth security-related experimentation |
-| [Hacking-Tools](https://github.com/EngOtiendeJr/Hacking-Tools) | Security tools collection |
-| [T-HYDRA](https://github.com/EngOtiendeJr/T-HYDRA) | Security tooling |
-| [Termux-Hydra](https://github.com/EngOtiendeJr/Termux-Hydra) | Termux security tooling |
-| [Parrot-in-Termux2](https://github.com/EngOtiendeJr/Parrot-in-Termux2) | Linux environment experimentation |
-
-*Security-related projects should only be used in environments and systems where testing is authorised.*
-
-### Linux, automation and development environments
-
-| Repository | Project |
-|---|---|
-| [Andrax-Termux](https://github.com/EngOtiendeJr/Andrax-Termux) | Termux environment |
-| [termux-desktop](https://github.com/EngOtiendeJr/termux-desktop) | Desktop environment experimentation |
-| [termux-hacklab](https://github.com/EngOtiendeJr/termux-hacklab) | Termux development environment |
-| [termux-theme-changer](https://github.com/EngOtiendeJr/termux-theme-changer) | Terminal customisation |
-| [n8n](https://github.com/EngOtiendeJr/n8n) | Workflow automation platform repository |
-| [n8n-render](https://github.com/EngOtiendeJr/n8n-render) | Automation deployment project |
-| [n8n-workflows](https://github.com/EngOtiendeJr/n8n-workflows) | Workflow automation |
-| [nocobase](https://github.com/EngOtiendeJr/nocobase) | No-code application platform repository |
-| [Live](https://github.com/EngOtiendeJr/Live) | Development repository |
-| [strykerapp](https://github.com/EngOtiendeJr/strykerapp) | Application development |
-| [tools](https://github.com/EngOtiendeJr/tools) | Development tools |
-
-## 06 — CURRENT DEVELOPMENT FOCUS
-
-- Building full-stack applications using Python and Django.
-- Improving JavaScript and frontend development skills.
-- Strengthening database design and management knowledge.
-- Exploring AI-powered computer vision applications.
-- Developing embedded systems and IoT prototypes.
-- Advancing cybersecurity and networking fundamentals.
-- Improving software architecture, testing and deployment.
-- Applying technology to Scouting and community development.
-
-## 07 — PROFESSIONAL INTERESTS
-
-I welcome opportunities to collaborate, learn and contribute in:
-
-- Software engineering and application development.
-- Artificial intelligence and computer vision.
-- IoT and embedded systems.
-- Cybersecurity and ethical security research.
-- Technology innovation and entrepreneurship.
-- Scouting, youth empowerment and community technology initiatives.
 
 ---
 
-<div align="center">
+\<p align="center">   \<strong>BUILD. INNOVATE. SERVE.\</strong>   \<br/>   \<sub>Technology with purpose. Progress through service.\</sub> \</p>
 
-## BE PREPARED ⚜️
-
-### BUILD WITH PURPOSE. LEAD THROUGH SERVICE. INNOVATE FOR IMPACT.
-
-**Reagan Otiende**
-
-*Technology · Leadership · Service · Progress*
-
-</div>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=EngOtiendeJr&style=flat-square&color=0969DA&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=EngOtiendeJr\&style=flat-square\&color=0969DA\&label=PROFILE+VIEWS)" alt="Profile views"/> \</p>
